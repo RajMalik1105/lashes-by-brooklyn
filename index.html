@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lashes by Brooklyn Lauzon</title>
+    <link
+      rel="preload"
+      as="image"
+      href="./assets/lashes-by-brooklyn-logo.jpg"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="./assets/hero-lash-set.jpg"
+      fetchpriority="high"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Italiana&family=Jost:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <!-- 1. Rotating Circular Emblem Preloader -->
+    <div
+      id="preloader"
+      class="preloader"
+      role="status"
+      aria-live="polite"
+      aria-label="Loading Lashes by Brooklyn Lauzon"
+    >
+      <div class="preloader-emblem">
+        <img
+          src="./assets/lashes-by-brooklyn-logo.jpg"
+          alt="Lashes by Brooklyn Lauzon"
+          width="500"
+          height="500"
+          fetchpriority="high"
+          decoding="async"
+          draggable="false"
+        />
+      </div>
+    </div>
+
+    <!-- 2. Minimal Auto-Hiding Navbar -->
+    <header id="site-header" class="site-header">
+      <a href="#top" class="brand-link">
+        <div class="brand-badge">
+          <img
+            src="./assets/lashes-by-brooklyn-logo.jpg"
+            alt=""
+            width="500"
+            height="500"
+            decoding="async"
+          />
+        </div>
+        <span class="brand-wordmark">Lashes by Brooklyn Lauzon</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about">Meet Brooklyn</a>
+        <a href="#services">Services</a>
+        <a href="#lookbook">Lookbook</a>
+      </nav>
+
+      <a
+        href="https://book.squareup.com/appointments/w1b8e8uyybefjb/location/LN918BWXJKY6G/services?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAadhedMHmFrnaed2SNj55y9yXdlaNQQNEMf32Q4sK_itNMZrQi2_6-RoVJAODw_aem_dL1-pZk_a0beXmEAMYLA2g"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="nav-cta"
+      >
+        Book Now
+      </a>
+    </header>
+
+    <main>
+      <!-- 3. Full-Bleed Bottom-Anchored Hero -->
+      <section id="top" class="hero" aria-label="Lashes by Brooklyn Lauzon">
+        <img
+          src="./assets/hero-lash-set.jpg"
+          alt="Lashes by Brooklyn Lauzon"
+          width="824"
+          height="1024"
+          fetchpriority="high"
+          decoding="async"
+          class="hero-bg"
+        />
+        <div class="hero-overlay" aria-hidden="true"></div>
+
+        <div class="hero-content">
+          <p class="hero-eyebrow">LASHES BY BROOKLYN LAUZON</p>
+          <h1 class="hero-title">Effortless Artistry.</h1>
+          <p class="hero-subtitle">
+            Custom-mapped lash extensions and luxury studio care
+          </p>
+          <a
+            href="https://book.squareup.com/appointments/w1b8e8uyybefjb/location/LN918BWXJKY6G/services?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAadhedMHmFrnaed2SNj55y9yXdlaNQQNEMf32Q4sK_itNMZrQi2_6-RoVJAODw_aem_dL1-pZk_a0beXmEAMYLA2g"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hero-cta"
+          >
+            Book an Appointment
+          </a>
+        </div>
+      </section>
+
+      <!-- 4. Meet the Artist (Expanding Sliding Reveal Card) -->
+      <section id="about" class="about-section" aria-labelledby="about-heading">
+        <div class="about-container">
+          <p class="about-eyebrow">THE ARTIST BEHIND THE STUDIO</p>
+          <h2 id="about-heading" class="about-heading">Meet the Artist</h2>
+          <p id="about-cue" class="about-cue">HOVER OVER PHOTO TO REVEAL</p>
+
+          <div
+            id="artist-card"
+            class="artist-card"
+            data-expanded="false"
+            data-cursor="HOVER"
+          >
+            <div class="artist-bio-wrap">
+              <div class="artist-bio-inner">
+                <h3 class="artist-bio-title">
+                  Hey There! I&apos;m <span>Brooklyn</span>
+                </h3>
+                <p class="artist-bio-tagline">
+                  Aka your new favourite lash artist!
+                </p>
+                <p class="artist-bio-copy">
+                  I&apos;m located in Lively, Ontario &amp; have been lashing
+                  since 2016. I love helping clients feel more confident, wake
+                  up feeling beautiful &amp; achieve the lashes of their dreams.
+                  Whether you want a subtle lash look or a glamorous lash look,
+                  I&apos;m your gal!
+                </p>
+                <span class="artist-tap-close">TAP TO CLOSE</span>
+              </div>
+            </div>
+
+            <div class="artist-photo-frame">
+              <img
+                src="./assets/brooklyn-portrait.jpg"
+                alt="Brooklyn Lauzon"
+                width="942"
+                height="1024"
+                loading="lazy"
+                decoding="async"
+                draggable="false"
+                class="artist-photo"
+              />
+              <div class="artist-photo-cue" aria-hidden="true">
+                <span id="artist-photo-cue-text">HOVER TO REVEAL</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Services Section (Filterable Pop-Out Horizontal Stripes) -->
+      <section
+        id="services"
+        class="services-section"
+        aria-labelledby="services-heading"
+      >
+        <div class="services-container">
+          <div class="services-header">
+            <div>
+              <p class="services-eyebrow">
+                BY BROOKLYN LAUZON • LIVELY, ONTARIO
+              </p>
+              <h2 id="services-heading" class="services-title">Services</h2>
+            </div>
+
+            <div class="services-controls">
+              <span class="services-cue">
+                HOVER SERVICE FOR PRICING &amp; DURATION
+              </span>
+
+              <div
+                id="service-tabs"
+                class="service-tabs"
+                role="group"
+                aria-label="Filter services"
+              >
+                <button
+                  type="button"
+                  class="service-tab is-active"
+                  data-filter="all"
+                  aria-pressed="true"
+                >
+                  ALL SERVICES
+                </button>
+                <button
+                  type="button"
+                  class="service-tab"
+                  data-filter="sets"
+                  aria-pressed="false"
+                >
+                  FULL SETS &amp; LIFTS
+                </button>
+                <button
+                  type="button"
+                  class="service-tab"
+                  data-filter="fills"
+                  aria-pressed="false"
+                >
+                  REFILLS &amp; TOUCH-UPS
+                </button>
+                <span
+                  id="service-tab-underline"
+                  class="service-tab-underline"
+                  aria-hidden="true"
+                ></span>
+              </div>
+            </div>
+          </div>
+
+          <div id="services-list" class="services-list"></div>
+        </div>
+      </section>
+
+      <!-- 6. Lookbook (Centered 10-Card Swipe & Wheel Deck) -->
+      <section
+        id="lookbook"
+        class="lookbook-section"
+        aria-labelledby="lookbook-heading"
+      >
+        <div class="lookbook-container">
+          <p class="lookbook-eyebrow">LOOKBOOK • BEFORE &amp; AFTER</p>
+          <h2 id="lookbook-heading" class="lookbook-title">Signature Sets</h2>
+          <p class="lookbook-cue">TAP OR SWIPE HORIZONTALLY</p>
+
+          <div id="lookbook-stage" class="lookbook-stage"></div>
+
+          <p id="lookbook-counter" class="lookbook-counter">01 / 10</p>
+          <div id="lookbook-indices" class="lookbook-indices"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 7. Architectural 3-Column Footer -->
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-grid">
+          <!-- Column 1: Logo, Wordmark, Book & Instagram -->
+          <div class="footer-col-brand">
+            <a href="#top" class="footer-brand-link">
+              <div class="footer-logo-badge">
+                <img
+                  src="./assets/lashes-by-brooklyn-logo.jpg"
+                  alt=""
+                  width="500"
+                  height="500"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div>
+                <span class="footer-wordmark">Lashes by Brooklyn Lauzon</span>
+                <span class="footer-submark">LUXURY LASH STUDIO</span>
+              </div>
+            </a>
+
+            <div class="footer-actions">
+              <a
+                href="https://book.squareup.com/appointments/w1b8e8uyybefjb/location/LN918BWXJKY6G/services?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAadhedMHmFrnaed2SNj55y9yXdlaNQQNEMf32Q4sK_itNMZrQi2_6-RoVJAODw_aem_dL1-pZk_a0beXmEAMYLA2g"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-book-btn"
+              >
+                Book Now
+              </a>
+
+              <a
+                href="https://www.instagram.com/lashesbybrooklynlauzon/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Lashes by Brooklyn Lauzon on Instagram"
+                class="footer-ig-link"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="icon-ig"
+                  aria-hidden="true"
+                >
+                  <rect x="2.5" y="2.5" width="19" height="19" rx="5" />
+                  <circle cx="12" cy="12" r="4.2" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                </svg>
+                <span>@lashesbybrooklynlauzon</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Column 2: Address & Phone -->
+          <div class="footer-col-contact">
+            <div>
+              <p class="footer-label">ADDRESS</p>
+              <a
+                href="https://maps.google.com/?q=276+Pine+St,+Lively,+ON+P3Y+1N1"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-contact-link"
+              >
+                276 Pine St<br />
+                LIVELY, ON P3Y1N1
+              </a>
+            </div>
+
+            <div>
+              <p class="footer-label">PHONE</p>
+              <a href="tel:+17058628127" class="footer-contact-link">
+                (705) 862-8127
+              </a>
+            </div>
+          </div>
+
+          <!-- Column 3: Studio Hours -->
+          <div class="footer-col-hours">
+            <p class="footer-label">STUDIO HOURS</p>
+            <ul class="hours-list">
+              <li><span class="day is-closed">Sunday</span><span class="time is-closed">Closed</span></li>
+              <li><span class="day is-closed">Monday</span><span class="time is-closed">Closed</span></li>
+              <li><span class="day is-open">Tuesday</span><span class="time">9:00 AM – 9:00 PM</span></li>
+              <li><span class="day is-open">Wednesday</span><span class="time">9:00 AM – 9:00 PM</span></li>
+              <li><span class="day is-open">Thursday</span><span class="time">9:00 AM – 9:00 PM</span></li>
+              <li><span class="day is-closed">Friday</span><span class="time is-closed">Closed</span></li>
+              <li><span class="day is-closed">Saturday</span><span class="time is-closed">Closed</span></li>
+            </ul>
+            <p class="hours-tz">Times shown in business time zone (EST)</p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="footer-copyright">
+            © <span id="footer-year">2026</span> LASHES BY BROOKLYN LAUZON
+          </p>
+
+          <a
+            href="https://www.instagram.com/rmwebcraft/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-credit"
+          >
+            <span class="footer-credit-title">
+              <span>Designed by RMWebcraft</span>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="icon-ig-sm"
+                aria-hidden="true"
+              >
+                <rect x="2.5" y="2.5" width="19" height="19" rx="5" />
+                <circle cx="12" cy="12" r="4.2" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+            </span>
+            <span class="footer-credit-sub">
+              connect to build your digital space
+            </span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Persistent Fixed Bottom Booking Bar (Mobile Only — Visible After Preloader) -->
+    <div id="mobile-booking-bar" class="mobile-booking-bar" hidden>
+      <a
+        href="https://book.squareup.com/appointments/w1b8e8uyybefjb/location/LN918BWXJKY6G/services?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAadhedMHmFrnaed2SNj55y9yXdlaNQQNEMf32Q4sK_itNMZrQi2_6-RoVJAODw_aem_dL1-pZk_a0beXmEAMYLA2g"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Book an Appointment
+      </a>
+    </div>
+  </body>
+</html>
